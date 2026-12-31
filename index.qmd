@@ -1,14 +1,16 @@
 ---
-title: "Sinthavanh CHANTHAVONG"
+title: "Sinthavanh CHANTHAVONG, PhD"
+pagetitle: "Sinthavanh CHANTHAVONG, PhD"
 subtitle: "Development Economics | Trade Policy | Digital Economy"
 author: "Sinthavanh CHANTHAVONG"
-description: "Sinthavanh CHANTHAVONG is a Ph.D. candidate in Development Economics at Nagoya University working on trade policy, digital economy governance, causal inference, CGE modeling, and Lao PDR development."
+description: "Dr. Sinthavanh CHANTHAVONG is a Development Economist (PhD, Nagoya University) researching international trade, digital economy governance, firm productivity, causal inference, and CGE modeling in Lao PDR and ASEAN."
 keywords:
   - Sinthavanh CHANTHAVONG
   - development economics
   - trade policy
   - digital economy
   - Lao PDR
+  - ASEAN
   - Nagoya University
   - causal inference
   - CGE modeling
@@ -16,85 +18,152 @@ image: assets/profile-photo.jpg
 ---
 
 ::: {.name-card}
+::: {.sidebar-rail}
 ::: {.portrait}
 ![](assets/profile-photo.jpg){fig-alt="Portrait of Sinthavanh CHANTHAVONG"}
 :::
 
-::: {.card-body}
-# Sinthavanh CHANTHAVONG
-
-**Ph.D. Candidate in Development Economics**  
-Graduate School of International Development, Nagoya University
-
-I work on trade policy, digital economy governance, and development challenges in Lao PDR and ASEAN.
-
-::: {.tags}
-[Trade Policy]{.tag}
-[Digital Economy]{.tag}
-[Development Economics]{.tag}
-:::
-
-::: {.profile-sections}
-::: {.profile-section}
-## Key Skills
-
-::: {.skill-tags}
-[Trade Policy Analysis]{.skill}
-[Development Economics]{.skill}
-[Causal Inference]{.skill}
-[Firm-Level Analysis]{.skill}
-[CGE / GTAP Modeling]{.skill}
-[Panel Data Econometrics]{.skill}
-[Natural Language Processing]{.skill}
-[Legal and Policy Mapping]{.skill}
-[R, Stata, Python, GAMS]{.skill}
-:::
-:::
-
-::: {.profile-section}
-## Education
-
-- **Ph.D. in International Development**, Nagoya University, 2023-2026
-- **M.A. in Asia Pacific Studies**, Thammasat University, 2016-2018
-- **B.A. in International Relations**, National University of Laos, 2012-2016
-:::
-
-::: {.profile-section}
-## Working Profile
-
-- **Research Assistant**, Nagoya University, 2025-2026  
-  Trade, tariff, non-tariff measure, and supply-chain data work.
-- **Teaching Assistant**, Nagoya University, 2024-2026  
-  R, Stata, empirical workflow, and seminar research support.
-- **Trade Officer**, Ministry of Industry and Commerce, Lao PDR, 2018-2022  
-  ASEAN/RCEP e-commerce policy, regulatory gap assessment, and paperless-trade readiness work.
-:::
-
-::: {.profile-section}
-## Open Projects
-
-- [**OpenLaw**](https://github.com/SinthavanhCTV/OpenLaw)  
-  Machine-readable bilingual Lao PDR legislation repository for legal research, AI-assisted analysis, and public access to legal information.
-:::
-
-::: {.profile-section}
-## Publications
-
-**Published article**
-
-- [Quantifying the Impact of Trade Liberalization on Lao Imports: Evidence from Product-Level Data](https://link.springer.com/article/10.1007/s42495-024-00136-0). *International Journal of Economic Policy Studies*, 2024.
-
-**Working papers**
-
-- [Critical Minerals, Critical Choices: Reshaping EU Strategy in Global Electric Vehicle Supply Chains](https://adelaide.edu.au/content/dam/adelaideuniversity/documents/research/research-institutes-centres-concentrations/institute-for-international-trade/jean-monnet-centre-of-excellence-in-trade---environment-/wp26-critical-minerals-critical-choices.pdf), with Christian Otchia.
-- [Future Trade Integration, LDC Graduation, and Lao Economic Development: A General Equilibrium Analysis](https://www.gtap.agecon.purdue.edu/uploads/resources/download/13405.pdf).
-:::
+::: {.rail-meta}
+**PhD in Development Economics**  
+Nagoya University (2026)  
+Vientiane, Lao PDR
 :::
 
 ::: {.card-links}
-[Email](mailto:sinthavanh.ctv@gmail.com)
+[Email](mailto:sinthavanh.ctv@gmail.com){.btn-primary}
 [ORCID](https://orcid.org/0009-0006-6795-0571)
 [OpenLaw](https://github.com/SinthavanhCTV/OpenLaw)
+:::
+
+::: {.section-nav}
+[Methods](#research-methods)
+[Publications](#publications)
+[Education](#education-grants)
+[Affiliation](#affiliation)
+[Projects](#open-projects)
+:::
+:::
+
+::: {.card-body}
+::: {.hero-block}
+# Sinthavanh CHANTHAVONG, PhD
+
+**Development Economist & Policy Researcher**
+
+I research international trade, digital economy governance, firm productivity, and structural transformation in Lao PDR and ASEAN, combining causal inference, network analysis, and computable general equilibrium (CGE) modeling.
+
+::: {.tags}
+[Development Economics]{.tag}
+[Trade Policy]{.tag}
+[Digital Economy]{.tag}
+[CGE Modeling]{.tag}
+:::
+:::
+
+::: {.profile-sections}
+::: {#research-methods .profile-section}
+## Research Methods & Skills
+
+::: {.skill-tags}
+[Causal Inference]{.skill}
+[Firm-Level Microeconometrics]{.skill}
+[Panel Data Econometrics]{.skill}
+[CGE / GTAP Modeling]{.skill}
+[Network Analysis]{.skill}
+[Natural Language Processing]{.skill}
+[Legal & Policy Text Analysis]{.skill}
+[R, Stata, Python, GAMS]{.skill}
+[SQL, DuckDB]{.skill}
+:::
+:::
+
+::: {#publications .profile-section}
+## Publications & Working Papers
+
+::: {.pub-list}
+::: {.pub-item}
+[Journal Article · 2024]{.pub-badge .badge-journal}  
+[Quantifying the Impact of Trade Liberalization on Lao Imports: Evidence from Product-Level Data ↗](https://link.springer.com/article/10.1007/s42495-024-00136-0){.pub-title}  
+*International Journal of Economic Policy Studies*, 2024.
+:::
+
+::: {.pub-item}
+[Working Paper · 2025]{.pub-badge .badge-wp}  
+[Critical Minerals, Critical Choices: Reshaping EU Strategy in Global Electric Vehicle Supply Chains ↗](https://adelaide.edu.au/content/dam/adelaideuniversity/documents/research/research-institutes-centres-concentrations/institute-for-international-trade/jean-monnet-centre-of-excellence-in-trade---environment-/wp26-critical-minerals-critical-choices.pdf){.pub-title}  
+With Christian Otchia · Working Paper 26, Institute for International Trade, University of Adelaide (Jean Monnet Centre of Excellence in Trade & Environment).
+:::
+
+::: {.pub-item}
+[Working Paper · 2026]{.pub-badge .badge-wp}  
+[Cash Transfers versus Contribution Subsidies: Evidence on Labor Formalization from Thailand's COVID-19 Social Protection Expansion]{.pub-title-plain}  
+With Thamolwan Pingmuang, Nilaphay Phommachanh, and Christian Samen Otchia · March 2026.
+:::
+
+::: {.pub-item}
+[Working Paper · 2026]{.pub-badge .badge-wp}  
+[Trade Agreements and Within-Firm Labor Formalization: Evidence from the Vietnam–Japan Economic Partnership Agreement]{.pub-title-plain}  
+With Le Hong Hanh Nguyen and Christian Otchia.
+:::
+
+::: {.pub-item}
+[GTAP Conference · 2026]{.pub-badge .badge-wp}  
+[Future Trade Integration, LDC Graduation, and Lao Economic Development: A General Equilibrium Analysis ↗](https://www.gtap.agecon.purdue.edu/uploads/resources/download/13405.pdf){.pub-title}  
+29th Annual Conference on Global Economic Analysis, 2026.
+:::
+
+::: {.pub-item .pub-wip}
+[In Progress]{.pub-badge .badge-wip}  
+[WTO Accession, Trade Exposure, and Firm Productivity: Evidence from Lao Firm Censuses]{.pub-title-plain}  
+With Christian Otchia and Satoshi Shimizutani.
+:::
+
+::: {.pub-item .pub-wip}
+[In Progress]{.pub-badge .badge-wip}  
+[Market Access and Export Performance of Laos: Evidence from Causal Inference]{.pub-title-plain}  
+Working manuscript.
+:::
+:::
+:::
+
+::: {#education-grants .profile-section}
+## Education & Grants
+
+::: {.edu-list}
+- **Ph.D. in International Development (Development Economics)**  
+  Graduate School of International Development (GSID), Nagoya University, Japan · *2023–2026*
+- **M.A. in Asia Pacific Studies**  
+  College of Interdisciplinary Studies, Thammasat University, Thailand · *2016–2018*
+- **B.A. in International Relations**  
+  Faculty of Law and Political Science, National University of Laos · *2012–2016*
+- **ERIA 2026 GTAP Conference Participation Grant**  
+  Economic Research Institute for ASEAN and East Asia (ERIA) · *2026*
+:::
+:::
+
+::: {#affiliation .profile-section}
+## Affiliation & Background
+
+- **Ministry of Industry and Commerce (MOIC), Lao PDR**  
+  Trade policy, digital economy and e-commerce regulation, competition policy, and ASEAN/RCEP economic integration.
+- **Graduate School of International Development, Nagoya University** (*2024–2026*)  
+  Research Assistant & Teaching Assistant — bilateral trade, tariff, and non-tariff measure supply-chain data analysis; R and Stata empirical research workflows.
+:::
+
+::: {#open-projects .profile-section}
+## Open Research Projects
+
+::: {.project-card}
+::: {.project-head}
+**OpenLaw**
+[GitHub ↗](https://github.com/SinthavanhCTV/OpenLaw){.project-link}
+:::
+Machine-readable bilingual Lao PDR legislation repository designed for legal research, AI-assisted policy analysis, and open public access to statutory texts.
+:::
+:::
+:::
+
+::: {.site-footer}
+© 2026 Sinthavanh Chanthavong · Vientiane, Lao PDR
 :::
 :::
 :::
