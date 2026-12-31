@@ -146,7 +146,7 @@ Working manuscript.
 - **Ministry of Industry and Commerce (MOIC), Lao PDR**  
   Trade policy, digital economy and e-commerce regulation, competition policy, and ASEAN/RCEP economic integration.
 - **Graduate School of International Development, Nagoya University** (*2024–2026*)  
-  Research Assistant & Teaching Assistant — bilateral trade, tariff, and non-tariff measure supply-chain data analysis; R and Stata empirical research workflows.
+  Research Assistant & Teaching Assistant: bilateral trade, tariff, and non-tariff measure supply-chain data analysis; R and Stata empirical research workflows.
 :::
 
 ::: {#open-projects .profile-section}
